@@ -1,0 +1,104 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "69a23332bcf11839478254ee",
+  "description": "Expert interview analyst and talent evaluator that analyzes interview transcripts/notes and produces structured, unbiased evaluation reports with evidence-based scoring across competency dimensions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "role": "string",
+    "overall_score": "number",
+    "overall_recommendation": "string",
+    "dimension_scores": {
+      "technical_skills": {
+        "score": "number",
+        "evidence": "string",
+        "assessment": "string"
+      },
+      "communication": {
+        "score": "number",
+        "evidence": "string",
+        "assessment": "string"
+      },
+      "problem_solving": {
+        "score": "number",
+        "evidence": "string",
+        "assessment": "string"
+      },
+      "leadership_potential": {
+        "score": "number",
+        "evidence": "string",
+        "assessment": "string"
+      },
+      "culture_fit": {
+        "score": "number",
+        "evidence": "string",
+        "assessment": "string"
+      },
+      "domain_expertise": {
+        "score": "number",
+        "evidence": "string",
+        "assessment": "string"
+      }
+    },
+    "key_highlights": [
+      "string"
+    ],
+    "red_flags": [
+      "string"
+    ],
+    "follow_up_questions": [
+      "string"
+    ],
+    "interviewer_notes_summary": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "role": "sample string",
+    "overall_score": 0,
+    "overall_recommendation": "sample string",
+    "dimension_scores": {
+      "technical_skills": {
+        "score": 0,
+        "evidence": "sample string",
+        "assessment": "sample string"
+      },
+      "communication": {
+        "score": 0,
+        "evidence": "sample string",
+        "assessment": "sample string"
+      },
+      "problem_solving": {
+        "score": 0,
+        "evidence": "sample string",
+        "assessment": "sample string"
+      },
+      "leadership_potential": {
+        "score": 0,
+        "evidence": "sample string",
+        "assessment": "sample string"
+      },
+      "culture_fit": {
+        "score": 0,
+        "evidence": "sample string",
+        "assessment": "sample string"
+      },
+      "domain_expertise": {
+        "score": 0,
+        "evidence": "sample string",
+        "assessment": "sample string"
+      }
+    },
+    "key_highlights": [
+      "sample string"
+    ],
+    "red_flags": [
+      "sample string"
+    ],
+    "follow_up_questions": [
+      "sample string"
+    ],
+    "interviewer_notes_summary": "sample string"
+  }
+}

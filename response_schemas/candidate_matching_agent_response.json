@@ -1,0 +1,54 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "69a233316688d7fdfe2a0010",
+  "description": "Expert talent matching and ranking specialist that performs semantic matching between sourced candidate profiles and job descriptions. Ranks candidates by fit score, highlights skill gaps, and provides match reasoning.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_candidates": [
+      {
+        "name": "string",
+        "match_score": "number",
+        "skill_matches": [
+          "string"
+        ],
+        "skill_gaps": [
+          "string"
+        ],
+        "strengths": [
+          "string"
+        ],
+        "concerns": [
+          "string"
+        ],
+        "reasoning": "string"
+      }
+    ],
+    "job_summary": "string",
+    "total_evaluated": "number"
+  },
+  "example_response": {
+    "ranked_candidates": [
+      {
+        "name": "sample string",
+        "match_score": 0,
+        "skill_matches": [
+          "sample string"
+        ],
+        "skill_gaps": [
+          "sample string"
+        ],
+        "strengths": [
+          "sample string"
+        ],
+        "concerns": [
+          "sample string"
+        ],
+        "reasoning": "sample string"
+      }
+    ],
+    "job_summary": "sample string",
+    "total_evaluated": 0
+  }
+}

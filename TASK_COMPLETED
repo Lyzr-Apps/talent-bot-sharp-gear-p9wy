@@ -1,0 +1,11 @@
+UI build complete.
+Files written:
+- app/page.tsx (main shell with sidebar, state management, section routing)
+- app/sections/DashboardSection.tsx (pipeline overview, stats, activity feed)
+- app/sections/SourcingSection.tsx (job requirements form, candidate cards)
+- app/sections/MatchingSection.tsx (ranked candidate table with expandable rows)
+- app/sections/EvaluationSection.tsx (chat-based screening with live scoring)
+- app/sections/SchedulingSection.tsx (interview scheduling form with calendar integration)
+- app/sections/AnalysisSection.tsx (interview notes analysis with competency scores)
+- app/sections/NegotiationSection.tsx (compensation analysis with market data)
+- app/sections/OfferSection.tsx (offer letter generation with file download)

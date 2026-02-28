@@ -1,0 +1,74 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a23333bf1c1e2382dd5f5c",
+  "description": "Expert compensation analyst and negotiation strategist that manages salary negotiation strategy within budget constraints. Analyzes market compensation data, candidate expectations, and role benchmarks to generate optimal offer recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "role": "string",
+    "location": "string",
+    "market_analysis": {
+      "median": "number",
+      "p25": "number",
+      "p75": "number",
+      "top_of_market": "number"
+    },
+    "recommended_offer": {
+      "base_salary": "number",
+      "bonus": "number",
+      "equity": "string",
+      "total_compensation": "number",
+      "benefits": [
+        "string"
+      ]
+    },
+    "negotiation_talking_points": [
+      "string"
+    ],
+    "risk_assessment": {
+      "acceptance_likelihood": "string",
+      "risk_factors": [
+        "string"
+      ]
+    },
+    "budget_analysis": {
+      "within_budget": "boolean",
+      "budget_utilization_percent": "number"
+    },
+    "final_recommendation": "string"
+  },
+  "example_response": {
+    "role": "sample string",
+    "location": "sample string",
+    "market_analysis": {
+      "median": 0,
+      "p25": 0,
+      "p75": 0,
+      "top_of_market": 0
+    },
+    "recommended_offer": {
+      "base_salary": 0,
+      "bonus": 0,
+      "equity": "sample string",
+      "total_compensation": 0,
+      "benefits": [
+        "sample string"
+      ]
+    },
+    "negotiation_talking_points": [
+      "sample string"
+    ],
+    "risk_assessment": {
+      "acceptance_likelihood": "sample string",
+      "risk_factors": [
+        "sample string"
+      ]
+    },
+    "budget_analysis": {
+      "within_budget": false,
+      "budget_utilization_percent": 0
+    },
+    "final_recommendation": "sample string"
+  }
+}

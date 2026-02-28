@@ -1,0 +1,62 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "69a233317e35e3f1981aa5f8",
+  "description": "Expert interviewer and candidate evaluator that conducts interactive AI-driven screening assessments via chat. Asks role-specific technical and behavioral questions, evaluates responses, and generates comprehensive suitability reports.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "role": "string",
+    "overall_score": "number",
+    "dimension_scores": {
+      "technical": "number",
+      "behavioral": "number",
+      "problem_solving": "number",
+      "communication": "number",
+      "culture_fit": "number"
+    },
+    "questions": [
+      {
+        "question": "string",
+        "category": "string"
+      }
+    ],
+    "key_strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "recommendation": "string",
+    "detailed_assessment": "string",
+    "screening_complete": "boolean"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "role": "sample string",
+    "overall_score": 0,
+    "dimension_scores": {
+      "technical": 0,
+      "behavioral": 0,
+      "problem_solving": 0,
+      "communication": 0,
+      "culture_fit": 0
+    },
+    "questions": [
+      {
+        "question": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "key_strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "recommendation": "sample string",
+    "detailed_assessment": "sample string",
+    "screening_complete": false
+  }
+}

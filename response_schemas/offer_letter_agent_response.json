@@ -1,0 +1,56 @@
+{
+  "agent_name": "Offer Letter Agent",
+  "agent_id": "69a233335774a33f3b46b62f",
+  "description": "Expert HR document specialist and offer letter writer that generates formal, professional offer letter documents based on finalized negotiation terms, role details, and company policies. Outputs downloadable PDF documents.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "offer_letter_content": "string",
+    "offer_summary": {
+      "candidate_name": "string",
+      "role": "string",
+      "department": "string",
+      "start_date": "string",
+      "base_salary": "number",
+      "bonus": "string",
+      "equity": "string",
+      "benefits": "string",
+      "reporting_to": "string",
+      "location": "string"
+    },
+    "metadata": {
+      "generated_date": "string",
+      "valid_until": "string",
+      "version": "string"
+    }
+  },
+  "example_response": {
+    "offer_letter_content": "sample string",
+    "offer_summary": {
+      "candidate_name": "sample string",
+      "role": "sample string",
+      "department": "sample string",
+      "start_date": "sample string",
+      "base_salary": 0,
+      "bonus": "sample string",
+      "equity": "sample string",
+      "benefits": "sample string",
+      "reporting_to": "sample string",
+      "location": "sample string"
+    },
+    "metadata": {
+      "generated_date": "sample string",
+      "valid_until": "sample string",
+      "version": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
